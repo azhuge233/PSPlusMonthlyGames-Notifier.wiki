@@ -1,3 +1,8 @@
+## InfoSource
+|       Name       |  Type  |    Default    | Description                                       |
+| :--------------: | :----: | :-----------: | ------------------------------------------------- |
+|   InfoSource    |  string  |    `"StoreAPI"`    | Must be "PSBlog", "PSNine" or "StoreAPI"              |
+
 ## Telegram
 
 |      Name      |  Type  |    Default    | Description                           |
@@ -103,8 +108,3 @@ Get your Discord channel Webhook URL first.
 | EnableMeow  |  bool  |       `false`       | Enable/Disable MeoW notification.                            |
 | MeowAddress | string | https://api.chuckfang.com | MeoW server address.<br />Do **NOT** add additional slash(`/`) at the end of the string. |
 |  MeowNickname  | string |    Empty as in `""`    | MeoW device nickname.                                           |
-
-## Other
-|       Name       |  Type  |    Default    | Description                                       |
-| :--------------: | :----: | :-----------: | ------------------------------------------------- |
-|   InfoSource    |  string  |    "StoreAPI"    | Must be "PSBlog", "PSNine" or "StoreAPI"              |
