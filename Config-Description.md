@@ -107,4 +107,4 @@ Get your Discord channel Webhook URL first.
 ## Other
 |       Name       |  Type  |    Default    | Description                                       |
 | :--------------: | :----: | :-----------: | ------------------------------------------------- |
-|   InfoSource    |  string  |    "PSBlog"    | Can only be "PSBlog" or "PSNine"                |
+|   InfoSource    |  string  |    "StoreAPI"    | Must be "PSBlog", "PSNine" or "StoreAPI"              |
